@@ -15,3 +15,31 @@ B.tech CSE Student <br>Aspiring Full-Stack Developer<br>C++ <br>Building Project
 [![](https://komarev.com/ghpvc/?username=singhmohitsm87-code\&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+## 🚀 Codeforces DSA Journey
+
+I am actively strengthening my Data Structures and Algorithms knowledge through problem-solving on **Codeforces**, using C++20.
+
+My focus is on developing logical thinking, understanding algorithms, improving problem-solving approaches, and writing efficient code.
+
+### 📚 Learning Progress
+
+| Sheet | Topic | Status |
+|---|---|---|
+| Sheet 01 | Data Types & Conditions | ✅ Completed |
+| Sheet 02 | Loops | 🔄 Upcoming |
+| Sheet 03 | Arrays | Upcoming |
+| Sheet 04 | Strings | Upcoming |
+| Sheet 05 | Functions | Upcoming |
+
+### 🎯 Current Goals
+- Strengthen DSA fundamentals.
+- Improve competitive programming skills.
+- Practice algorithmic problem-solving.
+- Develop efficient coding techniques.
+- Work towards Codeforces Specialist (1400+).
+
+**Platform:** Codeforces | **Language:** C++20
+
+*Learn. Practice. Analyze. Improve.*
+
