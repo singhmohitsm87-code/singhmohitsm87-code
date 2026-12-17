@@ -22,13 +22,15 @@ I am actively strengthening my Data Structures and Algorithms knowledge through 
 
 My focus is on developing logical thinking, understanding algorithms, improving problem-solving approaches, and writing efficient code.
 
-📚 Learning Progress
-Sheet	Topic	Status
-Sheet 01	Data Types & Conditions	✅ Completed
-Sheet 02	Loops	🔄 Upcoming
-Sheet 03	Arrays	Upcoming
-Sheet 04	Strings	Upcoming
-Sheet 05	Functions	Upcoming
+### 📚 Learning Progress
+
+| Sheet | Topic | Status | Solutions |
+|---|---|---|---|
+| Sheet 01 | Data Types & Conditions | ✅ Completed | [View Solutions](https://github.com/singhmohitsm87-code/Codeforces-Sheet-01-Data-Types-Conditions) |
+| Sheet 02 | Loops | 🔄 Upcoming | — |
+| Sheet 03 | Arrays | Upcoming | — |
+| Sheet 04 | Strings | Upcoming | — |
+| Sheet 05 | Functions | Upcoming | — |
 
 ### 🎯 Current Goals
 - Strengthen DSA fundamentals.
