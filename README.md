@@ -24,6 +24,24 @@ I am actively strengthening my Data Structures and Algorithms knowledge through 
 
 My focus is on developing logical thinking, understanding algorithms, improving problem-solving approaches, and writing efficient code.
 
+## 💻 Codeforces Profile
+
+<p align="center">
+  <a href="https://codeforces.com/profile/mohit0707">
+    <img src="https://img.shields.io/badge/Codeforces-mohit0707-blue?style=for-the-badge&logo=codeforces" />
+  </a>
+</p>
+
+- **Username:** [mohit0707](https://codeforces.com/profile/mohit0707)
+- **Current Rank:** Newbie
+- **Current Rating:** 780
+- **Maximum Rating:** 780
+- **Problems Solved:** 71
+- **Maximum Streak:** 18 Days
+- **Goal:** Specialist (1400+)
+
+
+
 ### 📚 Learning Progress
 
 | Sheet | Topic | Status | Solutions |
