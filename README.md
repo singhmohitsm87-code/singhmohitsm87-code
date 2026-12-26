@@ -27,7 +27,7 @@ My focus is on developing logical thinking, understanding algorithms, improving 
 | Sheet | Topic | Status | Solutions |
 |---|---|---|---|
 | Sheet 01 | Data Types & Conditions | ✅ Completed | [View Solutions](https://github.com/singhmohitsm87-code/Codeforces-Sheet-01-Data-Types-Conditions) |
-| Sheet 02 | Loops | 🔄 In Progress | [View Solutions](https://github.com/singhmohitsm87-code/Codeforces-Sheet-02-Loops) |
+| Sheet 02 | Loops | ✅ Completed | [View Solutions](https://github.com/singhmohitsm87-code/Codeforces-Sheet-02-Loops) |
 | Sheet 03 | Arrays | Upcoming | — |
 | Sheet 04 | Strings | Upcoming | — |
 | Sheet 05 | Functions | Upcoming | — |
